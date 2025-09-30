@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
+    --background: 120 60% 90%; /* Light green background */
     --foreground: 222.2 84% 4.9%;
 
     --card: 0 0% 100%;
@@ -97,10 +97,10 @@
 
   body {
     @apply bg-background text-foreground;
-    animation: twinkle-light 15s ease-in-out infinite alternate; /* Default light mode animation */
+    /* Removed twinkle-light animation for light mode */
   }
 
   .dark body {
-    animation: twinkle-dark 15s ease-in-out infinite alternate; /* Dark mode animation */
+    animation: twinkle-dark 15s ease-in-out infinite alternate; /* Dark mode animation remains */
   }
 }
