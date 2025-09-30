@@ -10,13 +10,14 @@ import {
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Trash2 } from 'lucide-react';
+import { format } from 'date-fns';
 
 export interface Expense {
   id: string;
   description: string;
   amount: number;
   category: string;
-  date: string;
+  date: Date; // Changed from string to Date
 }
 
 interface ExpenseListProps {
@@ -51,7 +52,7 @@ const ExpenseList: React.FC<ExpenseListProps> = ({ expenses, onDeleteExpense }) 
                     <TableCell className="font-medium">{expense.description}</TableCell>
                     <TableCell>{expense.category}</TableCell>
                     <TableCell className="text-right">${expense.amount.toFixed(2)}</TableCell>
-                    <TableCell className="text-right">{expense.date}</TableCell>
+                    <TableCell className="text-right">{format(expense.date, 'PPP')}</TableCell>
                     <TableCell className="text-right">
                       <Button
                         variant="destructive"
