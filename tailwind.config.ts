@@ -85,10 +85,26 @@ export default {
             height: "0",
           },
         },
+        // New keyframes for twinkling background
+        "twinkle-light": {
+          "0%, 100%": { backgroundColor: "hsl(0 0% 100%)" }, // white
+          "25%": { backgroundColor: "hsl(210 20% 98%)" }, // very light gray-blue
+          "50%": { backgroundColor: "hsl(0 0% 99%)" }, // slightly off-white
+          "75%": { backgroundColor: "hsl(200 10% 97%)" }, // another light gray-blue
+        },
+        "twinkle-dark": {
+          "0%, 100%": { backgroundColor: "hsl(222.2 84% 4.9%)" }, // dark blue/gray
+          "25%": { backgroundColor: "hsl(220 80% 6%)" }, // slightly darker
+          "50%": { backgroundColor: "hsl(225 85% 5.5%)" }, // slightly different hue
+          "75%": { backgroundColor: "hsl(223 82% 5.2%)" }, // another variation
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        // New animations for twinkling background
+        "twinkle-light": "twinkle-light 15s ease-in-out infinite alternate",
+        "twinkle-dark": "twinkle-dark 15s ease-in-out infinite alternate",
       },
     },
   },
